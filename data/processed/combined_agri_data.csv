@@ -1,0 +1,293 @@
+farmId,ph,nitrogen,phosphorus,potassium,recordedAt,date,temperature,humidity,rainfall,windSpeed,loggedAt,farm_name,farm_location,soil_health_score,crop_name,crop_variety,crop_status,crop_days_active
+cmrmgqyji0002zkltrv25y30v,6.09,43.5,18.7,24.0,2026-06-17 02:30:00+00:00,2026-06-17,21.4,44.7,0.0,11.2,2026-06-17 06:30:00+00:00,Sunrise Fields,"Punjab, India",53.0,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,6.09,43.5,18.7,24.0,2026-06-17 02:30:00+00:00,2026-06-17,21.4,44.7,0.0,11.2,2026-06-17 06:30:00+00:00,Sunrise Fields,"Punjab, India",53.0,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,6.09,43.5,18.7,24.0,2026-06-17 02:30:00+00:00,2026-06-17,21.4,44.7,0.0,11.2,2026-06-17 06:30:00+00:00,Sunrise Fields,"Punjab, India",53.0,Sugarcane,Co 0238,GROWING,101
+cmrmgqyji0002zkltrv25y30v,6.02,41.8,17.1,22.1,2026-06-18 02:30:00+00:00,2026-06-18,21.9,37.5,0.0,8.1,2026-06-18 06:30:00+00:00,Sunrise Fields,"Punjab, India",41.5,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,6.02,41.8,17.1,22.1,2026-06-18 02:30:00+00:00,2026-06-18,21.9,37.5,0.0,8.1,2026-06-18 06:30:00+00:00,Sunrise Fields,"Punjab, India",41.5,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,6.02,41.8,17.1,22.1,2026-06-18 02:30:00+00:00,2026-06-18,21.9,37.5,0.0,8.1,2026-06-18 06:30:00+00:00,Sunrise Fields,"Punjab, India",41.5,Sugarcane,Co 0238,GROWING,101
+cmrmgqyji0002zkltrv25y30v,5.92,39.9,15.9,28.4,2026-06-19 02:30:00+00:00,2026-06-19,24.1,44.0,0.0,22.4,2026-06-19 06:30:00+00:00,Sunrise Fields,"Punjab, India",51.7,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,5.92,39.9,15.9,28.4,2026-06-19 02:30:00+00:00,2026-06-19,24.1,44.0,0.0,22.4,2026-06-19 06:30:00+00:00,Sunrise Fields,"Punjab, India",51.7,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,5.92,39.9,15.9,28.4,2026-06-19 02:30:00+00:00,2026-06-19,24.1,44.0,0.0,22.4,2026-06-19 06:30:00+00:00,Sunrise Fields,"Punjab, India",51.7,Sugarcane,Co 0238,GROWING,101
+cmrmgqyji0002zkltrv25y30v,6.03,38.6,18.3,26.7,2026-06-20 02:30:00+00:00,2026-06-20,22.6,37.7,0.0,18.2,2026-06-20 06:30:00+00:00,Sunrise Fields,"Punjab, India",51.5,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,6.03,38.6,18.3,26.7,2026-06-20 02:30:00+00:00,2026-06-20,22.6,37.7,0.0,18.2,2026-06-20 06:30:00+00:00,Sunrise Fields,"Punjab, India",51.5,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,6.03,38.6,18.3,26.7,2026-06-20 02:30:00+00:00,2026-06-20,22.6,37.7,0.0,18.2,2026-06-20 06:30:00+00:00,Sunrise Fields,"Punjab, India",51.5,Sugarcane,Co 0238,GROWING,101
+cmrmgqyji0002zkltrv25y30v,5.82,35.5,17.1,24.2,2026-06-21 02:30:00+00:00,2026-06-21,23.6,41.1,0.0,17.1,2026-06-21 06:30:00+00:00,Sunrise Fields,"Punjab, India",26.9,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,5.82,35.5,17.1,24.2,2026-06-21 02:30:00+00:00,2026-06-21,23.6,41.1,0.0,17.1,2026-06-21 06:30:00+00:00,Sunrise Fields,"Punjab, India",26.9,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,5.82,35.5,17.1,24.2,2026-06-21 02:30:00+00:00,2026-06-21,23.6,41.1,0.0,17.1,2026-06-21 06:30:00+00:00,Sunrise Fields,"Punjab, India",26.9,Sugarcane,Co 0238,GROWING,101
+cmrmgqyji0002zkltrv25y30v,5.96,43.2,16.0,22.6,2026-06-22 02:30:00+00:00,2026-06-22,23.5,48.1,7.22,14.8,2026-06-22 06:30:00+00:00,Sunrise Fields,"Punjab, India",42.1,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,5.96,43.2,16.0,22.6,2026-06-22 02:30:00+00:00,2026-06-22,23.5,48.1,7.22,14.8,2026-06-22 06:30:00+00:00,Sunrise Fields,"Punjab, India",42.1,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,5.96,43.2,16.0,22.6,2026-06-22 02:30:00+00:00,2026-06-22,23.5,48.1,7.22,14.8,2026-06-22 06:30:00+00:00,Sunrise Fields,"Punjab, India",42.1,Sugarcane,Co 0238,GROWING,101
+cmrmgqyji0002zkltrv25y30v,5.9,42.9,18.3,29.2,2026-06-23 02:30:00+00:00,2026-06-23,25.0,45.8,0.0,13.3,2026-06-23 06:30:00+00:00,Sunrise Fields,"Punjab, India",62.5,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,5.9,42.9,18.3,29.2,2026-06-23 02:30:00+00:00,2026-06-23,25.0,45.8,0.0,13.3,2026-06-23 06:30:00+00:00,Sunrise Fields,"Punjab, India",62.5,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,5.9,42.9,18.3,29.2,2026-06-23 02:30:00+00:00,2026-06-23,25.0,45.8,0.0,13.3,2026-06-23 06:30:00+00:00,Sunrise Fields,"Punjab, India",62.5,Sugarcane,Co 0238,GROWING,101
+cmrmgqyji0002zkltrv25y30v,5.99,39.2,17.1,26.4,2026-06-24 02:30:00+00:00,2026-06-24,27.0,43.4,0.0,12.0,2026-06-24 06:30:00+00:00,Sunrise Fields,"Punjab, India",49.4,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,5.99,39.2,17.1,26.4,2026-06-24 02:30:00+00:00,2026-06-24,27.0,43.4,0.0,12.0,2026-06-24 06:30:00+00:00,Sunrise Fields,"Punjab, India",49.4,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,5.99,39.2,17.1,26.4,2026-06-24 02:30:00+00:00,2026-06-24,27.0,43.4,0.0,12.0,2026-06-24 06:30:00+00:00,Sunrise Fields,"Punjab, India",49.4,Sugarcane,Co 0238,GROWING,101
+cmrmgqyji0002zkltrv25y30v,6.03,38.5,16.0,24.3,2026-06-25 02:30:00+00:00,2026-06-25,25.3,51.0,0.0,10.0,2026-06-25 06:30:00+00:00,Sunrise Fields,"Punjab, India",40.4,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,6.03,38.5,16.0,24.3,2026-06-25 02:30:00+00:00,2026-06-25,25.3,51.0,0.0,10.0,2026-06-25 06:30:00+00:00,Sunrise Fields,"Punjab, India",40.4,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,6.03,38.5,16.0,24.3,2026-06-25 02:30:00+00:00,2026-06-25,25.3,51.0,0.0,10.0,2026-06-25 06:30:00+00:00,Sunrise Fields,"Punjab, India",40.4,Sugarcane,Co 0238,GROWING,101
+cmrmgqyji0002zkltrv25y30v,5.97,35.1,18.4,22.7,2026-06-26 02:30:00+00:00,2026-06-26,28.0,50.0,0.0,20.6,2026-06-26 06:30:00+00:00,Sunrise Fields,"Punjab, India",30.9,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,5.97,35.1,18.4,22.7,2026-06-26 02:30:00+00:00,2026-06-26,28.0,50.0,0.0,20.6,2026-06-26 06:30:00+00:00,Sunrise Fields,"Punjab, India",30.9,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,5.97,35.1,18.4,22.7,2026-06-26 02:30:00+00:00,2026-06-26,28.0,50.0,0.0,20.6,2026-06-26 06:30:00+00:00,Sunrise Fields,"Punjab, India",30.9,Sugarcane,Co 0238,GROWING,101
+cmrmgqyji0002zkltrv25y30v,6.02,43.3,17.5,28.6,2026-06-27 02:30:00+00:00,2026-06-27,26.7,46.3,0.0,19.5,2026-06-27 06:30:00+00:00,Sunrise Fields,"Punjab, India",65.3,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,6.02,43.3,17.5,28.6,2026-06-27 02:30:00+00:00,2026-06-27,26.7,46.3,0.0,19.5,2026-06-27 06:30:00+00:00,Sunrise Fields,"Punjab, India",65.3,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,6.02,43.3,17.5,28.6,2026-06-27 02:30:00+00:00,2026-06-27,26.7,46.3,0.0,19.5,2026-06-27 06:30:00+00:00,Sunrise Fields,"Punjab, India",65.3,Sugarcane,Co 0238,GROWING,101
+cmrmgqyji0002zkltrv25y30v,6.15,42.8,15.1,26.7,2026-06-28 02:30:00+00:00,2026-06-28,29.1,46.9,6.93,18.4,2026-06-28 06:30:00+00:00,Sunrise Fields,"Punjab, India",54.8,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,6.15,42.8,15.1,26.7,2026-06-28 02:30:00+00:00,2026-06-28,29.1,46.9,6.93,18.4,2026-06-28 06:30:00+00:00,Sunrise Fields,"Punjab, India",54.8,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,6.15,42.8,15.1,26.7,2026-06-28 02:30:00+00:00,2026-06-28,29.1,46.9,6.93,18.4,2026-06-28 06:30:00+00:00,Sunrise Fields,"Punjab, India",54.8,Sugarcane,Co 0238,GROWING,101
+cmrmgqyji0002zkltrv25y30v,6.12,40.8,18.3,25.1,2026-06-29 02:30:00+00:00,2026-06-29,28.6,49.5,0.0,15.5,2026-06-29 06:30:00+00:00,Sunrise Fields,"Punjab, India",50.7,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,6.12,40.8,18.3,25.1,2026-06-29 02:30:00+00:00,2026-06-29,28.6,49.5,0.0,15.5,2026-06-29 06:30:00+00:00,Sunrise Fields,"Punjab, India",50.7,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,6.12,40.8,18.3,25.1,2026-06-29 02:30:00+00:00,2026-06-29,28.6,49.5,0.0,15.5,2026-06-29 06:30:00+00:00,Sunrise Fields,"Punjab, India",50.7,Sugarcane,Co 0238,GROWING,101
+cmrmgqyji0002zkltrv25y30v,6.34,38.4,16.9,23.2,2026-06-30 02:30:00+00:00,2026-06-30,28.6,51.9,0.0,13.2,2026-06-30 06:30:00+00:00,Sunrise Fields,"Punjab, India",38.1,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,6.34,38.4,16.9,23.2,2026-06-30 02:30:00+00:00,2026-06-30,28.6,51.9,0.0,13.2,2026-06-30 06:30:00+00:00,Sunrise Fields,"Punjab, India",38.1,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,6.34,38.4,16.9,23.2,2026-06-30 02:30:00+00:00,2026-06-30,28.6,51.9,0.0,13.2,2026-06-30 06:30:00+00:00,Sunrise Fields,"Punjab, India",38.1,Sugarcane,Co 0238,GROWING,101
+cmrmgqyji0002zkltrv25y30v,6.28,35.2,15.8,29.4,2026-07-01 02:30:00+00:00,2026-07-01,28.9,57.1,0.0,10.9,2026-07-01 06:30:00+00:00,Sunrise Fields,"Punjab, India",49.7,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,6.28,35.2,15.8,29.4,2026-07-01 02:30:00+00:00,2026-07-01,28.9,57.1,0.0,10.9,2026-07-01 06:30:00+00:00,Sunrise Fields,"Punjab, India",49.7,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,6.28,35.2,15.8,29.4,2026-07-01 02:30:00+00:00,2026-07-01,28.9,57.1,0.0,10.9,2026-07-01 06:30:00+00:00,Sunrise Fields,"Punjab, India",49.7,Sugarcane,Co 0238,GROWING,101
+cmrmgqyji0002zkltrv25y30v,6.45,43.8,18.8,26.1,2026-07-02 02:30:00+00:00,2026-07-02,30.0,56.7,0.0,10.2,2026-07-02 06:30:00+00:00,Sunrise Fields,"Punjab, India",60.3,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,6.45,43.8,18.8,26.1,2026-07-02 02:30:00+00:00,2026-07-02,30.0,56.7,0.0,10.2,2026-07-02 06:30:00+00:00,Sunrise Fields,"Punjab, India",60.3,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,6.45,43.8,18.8,26.1,2026-07-02 02:30:00+00:00,2026-07-02,30.0,56.7,0.0,10.2,2026-07-02 06:30:00+00:00,Sunrise Fields,"Punjab, India",60.3,Sugarcane,Co 0238,GROWING,101
+cmrmgqyji0002zkltrv25y30v,6.48,41.0,17.5,24.6,2026-07-03 02:30:00+00:00,2026-07-03,30.0,61.5,0.0,21.4,2026-07-03 06:30:00+00:00,Sunrise Fields,"Punjab, India",48.3,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,6.48,41.0,17.5,24.6,2026-07-03 02:30:00+00:00,2026-07-03,30.0,61.5,0.0,21.4,2026-07-03 06:30:00+00:00,Sunrise Fields,"Punjab, India",48.3,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,6.48,41.0,17.5,24.6,2026-07-03 02:30:00+00:00,2026-07-03,30.0,61.5,0.0,21.4,2026-07-03 06:30:00+00:00,Sunrise Fields,"Punjab, India",48.3,Sugarcane,Co 0238,GROWING,101
+cmrmgqyji0002zkltrv25y30v,6.48,39.6,15.7,22.8,2026-07-04 02:30:00+00:00,2026-07-04,28.6,58.5,4.12,18.7,2026-07-04 06:30:00+00:00,Sunrise Fields,"Punjab, India",37.4,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,6.48,39.6,15.7,22.8,2026-07-04 02:30:00+00:00,2026-07-04,28.6,58.5,4.12,18.7,2026-07-04 06:30:00+00:00,Sunrise Fields,"Punjab, India",37.4,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,6.48,39.6,15.7,22.8,2026-07-04 02:30:00+00:00,2026-07-04,28.6,58.5,4.12,18.7,2026-07-04 06:30:00+00:00,Sunrise Fields,"Punjab, India",37.4,Sugarcane,Co 0238,GROWING,101
+cmrmgqyji0002zkltrv25y30v,6.72,37.9,18.1,29.0,2026-07-05 02:30:00+00:00,2026-07-05,29.4,62.0,0.0,18.1,2026-07-05 06:30:00+00:00,Sunrise Fields,"Punjab, India",57.0,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,6.72,37.9,18.1,29.0,2026-07-05 02:30:00+00:00,2026-07-05,29.4,62.0,0.0,18.1,2026-07-05 06:30:00+00:00,Sunrise Fields,"Punjab, India",57.0,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,6.72,37.9,18.1,29.0,2026-07-05 02:30:00+00:00,2026-07-05,29.4,62.0,0.0,18.1,2026-07-05 06:30:00+00:00,Sunrise Fields,"Punjab, India",57.0,Sugarcane,Co 0238,GROWING,101
+cmrmgqyji0002zkltrv25y30v,6.67,36.4,16.6,26.0,2026-07-06 02:30:00+00:00,2026-07-06,30.7,65.8,0.0,14.5,2026-07-06 06:30:00+00:00,Sunrise Fields,"Punjab, India",42.5,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,6.67,36.4,16.6,26.0,2026-07-06 02:30:00+00:00,2026-07-06,30.7,65.8,0.0,14.5,2026-07-06 06:30:00+00:00,Sunrise Fields,"Punjab, India",42.5,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,6.67,36.4,16.6,26.0,2026-07-06 02:30:00+00:00,2026-07-06,30.7,65.8,0.0,14.5,2026-07-06 06:30:00+00:00,Sunrise Fields,"Punjab, India",42.5,Sugarcane,Co 0238,GROWING,101
+cmrmgqyji0002zkltrv25y30v,6.77,44.6,15.6,25.3,2026-07-07 02:30:00+00:00,2026-07-07,30.2,65.4,0.0,13.3,2026-07-07 06:30:00+00:00,Sunrise Fields,"Punjab, India",54.7,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,6.77,44.6,15.6,25.3,2026-07-07 02:30:00+00:00,2026-07-07,30.2,65.4,0.0,13.3,2026-07-07 06:30:00+00:00,Sunrise Fields,"Punjab, India",54.7,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,6.77,44.6,15.6,25.3,2026-07-07 02:30:00+00:00,2026-07-07,30.2,65.4,0.0,13.3,2026-07-07 06:30:00+00:00,Sunrise Fields,"Punjab, India",54.7,Sugarcane,Co 0238,GROWING,101
+cmrmgqyji0002zkltrv25y30v,6.78,41.1,18.2,23.1,2026-07-08 02:30:00+00:00,2026-07-08,28.5,63.8,0.0,11.5,2026-07-08 06:30:00+00:00,Sunrise Fields,"Punjab, India",44.9,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,6.78,41.1,18.2,23.1,2026-07-08 02:30:00+00:00,2026-07-08,28.5,63.8,0.0,11.5,2026-07-08 06:30:00+00:00,Sunrise Fields,"Punjab, India",44.9,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,6.78,41.1,18.2,23.1,2026-07-08 02:30:00+00:00,2026-07-08,28.5,63.8,0.0,11.5,2026-07-08 06:30:00+00:00,Sunrise Fields,"Punjab, India",44.9,Sugarcane,Co 0238,GROWING,101
+cmrmgqyji0002zkltrv25y30v,6.68,39.0,17.4,29.3,2026-07-09 02:30:00+00:00,2026-07-09,28.7,62.1,0.0,10.0,2026-07-09 06:30:00+00:00,Sunrise Fields,"Punjab, India",59.0,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,6.68,39.0,17.4,29.3,2026-07-09 02:30:00+00:00,2026-07-09,28.7,62.1,0.0,10.0,2026-07-09 06:30:00+00:00,Sunrise Fields,"Punjab, India",59.0,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,6.68,39.0,17.4,29.3,2026-07-09 02:30:00+00:00,2026-07-09,28.7,62.1,0.0,10.0,2026-07-09 06:30:00+00:00,Sunrise Fields,"Punjab, India",59.0,Sugarcane,Co 0238,GROWING,101
+cmrmgqyji0002zkltrv25y30v,6.59,38.4,16.0,27.3,2026-07-10 02:30:00+00:00,2026-07-10,28.6,64.6,3.96,22.5,2026-07-10 06:30:00+00:00,Sunrise Fields,"Punjab, India",49.6,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,6.59,38.4,16.0,27.3,2026-07-10 02:30:00+00:00,2026-07-10,28.6,64.6,3.96,22.5,2026-07-10 06:30:00+00:00,Sunrise Fields,"Punjab, India",49.6,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,6.59,38.4,16.0,27.3,2026-07-10 02:30:00+00:00,2026-07-10,28.6,64.6,3.96,22.5,2026-07-10 06:30:00+00:00,Sunrise Fields,"Punjab, India",49.6,Sugarcane,Co 0238,GROWING,101
+cmrmgqyji0002zkltrv25y30v,6.56,36.0,18.6,25.3,2026-07-11 02:30:00+00:00,2026-07-11,28.7,64.9,0.0,20.0,2026-07-11 06:30:00+00:00,Sunrise Fields,"Punjab, India",42.5,Wheat,HD-2967,PLANTED,6
+cmrmgqyji0002zkltrv25y30v,6.56,36.0,18.6,25.3,2026-07-11 02:30:00+00:00,2026-07-11,28.7,64.9,0.0,20.0,2026-07-11 06:30:00+00:00,Sunrise Fields,"Punjab, India",42.5,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,6.56,36.0,18.6,25.3,2026-07-11 02:30:00+00:00,2026-07-11,28.7,64.9,0.0,20.0,2026-07-11 06:30:00+00:00,Sunrise Fields,"Punjab, India",42.5,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,6.56,36.0,18.6,25.3,2026-07-11 02:30:00+00:00,2026-07-11,28.7,64.9,0.0,20.0,2026-07-11 06:30:00+00:00,Sunrise Fields,"Punjab, India",42.5,Sugarcane,Co 0238,GROWING,101
+cmrmgqyji0002zkltrv25y30v,6.63,43.9,17.5,22.3,2026-07-12 02:30:00+00:00,2026-07-12,28.9,65.4,0.0,17.5,2026-07-12 06:30:00+00:00,Sunrise Fields,"Punjab, India",46.7,Wheat,HD-2967,PLANTED,6
+cmrmgqyji0002zkltrv25y30v,6.63,43.9,17.5,22.3,2026-07-12 02:30:00+00:00,2026-07-12,28.9,65.4,0.0,17.5,2026-07-12 06:30:00+00:00,Sunrise Fields,"Punjab, India",46.7,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,6.63,43.9,17.5,22.3,2026-07-12 02:30:00+00:00,2026-07-12,28.9,65.4,0.0,17.5,2026-07-12 06:30:00+00:00,Sunrise Fields,"Punjab, India",46.7,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,6.63,43.9,17.5,22.3,2026-07-12 02:30:00+00:00,2026-07-12,28.9,65.4,0.0,17.5,2026-07-12 06:30:00+00:00,Sunrise Fields,"Punjab, India",46.7,Sugarcane,Co 0238,GROWING,101
+cmrmgqyji0002zkltrv25y30v,6.5,41.5,15.7,29.1,2026-07-13 02:30:00+00:00,2026-07-13,26.4,67.8,0.0,16.3,2026-07-13 06:30:00+00:00,Sunrise Fields,"Punjab, India",60.7,Wheat,HD-2967,PLANTED,6
+cmrmgqyji0002zkltrv25y30v,6.5,41.5,15.7,29.1,2026-07-13 02:30:00+00:00,2026-07-13,26.4,67.8,0.0,16.3,2026-07-13 06:30:00+00:00,Sunrise Fields,"Punjab, India",60.7,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,6.5,41.5,15.7,29.1,2026-07-13 02:30:00+00:00,2026-07-13,26.4,67.8,0.0,16.3,2026-07-13 06:30:00+00:00,Sunrise Fields,"Punjab, India",60.7,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,6.5,41.5,15.7,29.1,2026-07-13 02:30:00+00:00,2026-07-13,26.4,67.8,0.0,16.3,2026-07-13 06:30:00+00:00,Sunrise Fields,"Punjab, India",60.7,Sugarcane,Co 0238,GROWING,101
+cmrmgqyji0002zkltrv25y30v,6.39,39.7,18.2,27.1,2026-07-14 02:30:00+00:00,2026-07-14,27.4,70.4,0.0,14.5,2026-07-14 06:30:00+00:00,Sunrise Fields,"Punjab, India",54.7,Wheat,HD-2967,PLANTED,6
+cmrmgqyji0002zkltrv25y30v,6.39,39.7,18.2,27.1,2026-07-14 02:30:00+00:00,2026-07-14,27.4,70.4,0.0,14.5,2026-07-14 06:30:00+00:00,Sunrise Fields,"Punjab, India",54.7,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,6.39,39.7,18.2,27.1,2026-07-14 02:30:00+00:00,2026-07-14,27.4,70.4,0.0,14.5,2026-07-14 06:30:00+00:00,Sunrise Fields,"Punjab, India",54.7,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,6.39,39.7,18.2,27.1,2026-07-14 02:30:00+00:00,2026-07-14,27.4,70.4,0.0,14.5,2026-07-14 06:30:00+00:00,Sunrise Fields,"Punjab, India",54.7,Sugarcane,Co 0238,GROWING,101
+cmrmgqyji0002zkltrv25y30v,6.33,37.3,16.9,24.9,2026-07-15 02:30:00+00:00,2026-07-15,27.2,69.7,0.0,12.2,2026-07-15 06:30:00+00:00,Sunrise Fields,"Punjab, India",41.3,Wheat,HD-2967,PLANTED,6
+cmrmgqyji0002zkltrv25y30v,6.33,37.3,16.9,24.9,2026-07-15 02:30:00+00:00,2026-07-15,27.2,69.7,0.0,12.2,2026-07-15 06:30:00+00:00,Sunrise Fields,"Punjab, India",41.3,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,6.33,37.3,16.9,24.9,2026-07-15 02:30:00+00:00,2026-07-15,27.2,69.7,0.0,12.2,2026-07-15 06:30:00+00:00,Sunrise Fields,"Punjab, India",41.3,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,6.33,37.3,16.9,24.9,2026-07-15 02:30:00+00:00,2026-07-15,27.2,69.7,0.0,12.2,2026-07-15 06:30:00+00:00,Sunrise Fields,"Punjab, India",41.3,Sugarcane,Co 0238,GROWING,101
+cmrmgqyji0002zkltrv25y30v,6.39,36.7,15.2,22.3,2026-07-16 02:30:00+00:00,2026-07-16,25.3,65.7,9.18,9.9,2026-07-16 06:30:00+00:00,Sunrise Fields,"Punjab, India",29.5,Wheat,HD-2967,PLANTED,6
+cmrmgqyji0002zkltrv25y30v,6.39,36.7,15.2,22.3,2026-07-16 02:30:00+00:00,2026-07-16,25.3,65.7,9.18,9.9,2026-07-16 06:30:00+00:00,Sunrise Fields,"Punjab, India",29.5,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqyji0002zkltrv25y30v,6.39,36.7,15.2,22.3,2026-07-16 02:30:00+00:00,2026-07-16,25.3,65.7,9.18,9.9,2026-07-16 06:30:00+00:00,Sunrise Fields,"Punjab, India",29.5,Rice,Basmati 370,MONITORING,46
+cmrmgqyji0002zkltrv25y30v,6.39,36.7,15.2,22.3,2026-07-16 02:30:00+00:00,2026-07-16,25.3,65.7,9.18,9.9,2026-07-16 06:30:00+00:00,Sunrise Fields,"Punjab, India",29.5,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,6.05,44.9,19.0,25.1,2026-06-17 02:30:00+00:00,2026-06-17,21.7,40.6,0.0,12.4,2026-06-17 06:30:00+00:00,Valley Harvest,"Maharashtra, India",59.6,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,6.05,44.9,19.0,25.1,2026-06-17 02:30:00+00:00,2026-06-17,21.7,40.6,0.0,12.4,2026-06-17 06:30:00+00:00,Valley Harvest,"Maharashtra, India",59.6,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,6.05,44.9,19.0,25.1,2026-06-17 02:30:00+00:00,2026-06-17,21.7,40.6,0.0,12.4,2026-06-17 06:30:00+00:00,Valley Harvest,"Maharashtra, India",59.6,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,6.03,42.9,16.9,22.3,2026-06-18 02:30:00+00:00,2026-06-18,21.5,44.5,0.0,9.8,2026-06-18 06:30:00+00:00,Valley Harvest,"Maharashtra, India",43.9,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,6.03,42.9,16.9,22.3,2026-06-18 02:30:00+00:00,2026-06-18,21.5,44.5,0.0,9.8,2026-06-18 06:30:00+00:00,Valley Harvest,"Maharashtra, India",43.9,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,6.03,42.9,16.9,22.3,2026-06-18 02:30:00+00:00,2026-06-18,21.5,44.5,0.0,9.8,2026-06-18 06:30:00+00:00,Valley Harvest,"Maharashtra, India",43.9,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,6.0,39.4,15.2,28.5,2026-06-19 02:30:00+00:00,2026-06-19,22.6,39.6,0.0,21.3,2026-06-19 06:30:00+00:00,Valley Harvest,"Maharashtra, India",54.1,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,6.0,39.4,15.2,28.5,2026-06-19 02:30:00+00:00,2026-06-19,22.6,39.6,0.0,21.3,2026-06-19 06:30:00+00:00,Valley Harvest,"Maharashtra, India",54.1,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,6.0,39.4,15.2,28.5,2026-06-19 02:30:00+00:00,2026-06-19,22.6,39.6,0.0,21.3,2026-06-19 06:30:00+00:00,Valley Harvest,"Maharashtra, India",54.1,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,6.04,38.1,18.5,26.3,2026-06-20 02:30:00+00:00,2026-06-20,23.4,44.8,0.0,18.7,2026-06-20 06:30:00+00:00,Valley Harvest,"Maharashtra, India",49.5,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,6.04,38.1,18.5,26.3,2026-06-20 02:30:00+00:00,2026-06-20,23.4,44.8,0.0,18.7,2026-06-20 06:30:00+00:00,Valley Harvest,"Maharashtra, India",49.5,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,6.04,38.1,18.5,26.3,2026-06-20 02:30:00+00:00,2026-06-20,23.4,44.8,0.0,18.7,2026-06-20 06:30:00+00:00,Valley Harvest,"Maharashtra, India",49.5,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,5.91,35.6,16.8,25.3,2026-06-21 02:30:00+00:00,2026-06-21,22.8,40.2,0.0,18.7,2026-06-21 06:30:00+00:00,Valley Harvest,"Maharashtra, India",34.6,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,5.91,35.6,16.8,25.3,2026-06-21 02:30:00+00:00,2026-06-21,22.8,40.2,0.0,18.7,2026-06-21 06:30:00+00:00,Valley Harvest,"Maharashtra, India",34.6,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,5.91,35.6,16.8,25.3,2026-06-21 02:30:00+00:00,2026-06-21,22.8,40.2,0.0,18.7,2026-06-21 06:30:00+00:00,Valley Harvest,"Maharashtra, India",34.6,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,5.95,44.7,15.7,23.4,2026-06-22 02:30:00+00:00,2026-06-22,23.5,41.7,6.04,14.6,2026-06-22 06:30:00+00:00,Valley Harvest,"Maharashtra, India",46.6,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,5.95,44.7,15.7,23.4,2026-06-22 02:30:00+00:00,2026-06-22,23.5,41.7,6.04,14.6,2026-06-22 06:30:00+00:00,Valley Harvest,"Maharashtra, India",46.6,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,5.95,44.7,15.7,23.4,2026-06-22 02:30:00+00:00,2026-06-22,23.5,41.7,6.04,14.6,2026-06-22 06:30:00+00:00,Valley Harvest,"Maharashtra, India",46.6,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,5.94,42.6,18.4,28.0,2026-06-23 02:30:00+00:00,2026-06-23,24.1,42.5,0.0,12.5,2026-06-23 06:30:00+00:00,Valley Harvest,"Maharashtra, India",60.4,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,5.94,42.6,18.4,28.0,2026-06-23 02:30:00+00:00,2026-06-23,24.1,42.5,0.0,12.5,2026-06-23 06:30:00+00:00,Valley Harvest,"Maharashtra, India",60.4,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,5.94,42.6,18.4,28.0,2026-06-23 02:30:00+00:00,2026-06-23,24.1,42.5,0.0,12.5,2026-06-23 06:30:00+00:00,Valley Harvest,"Maharashtra, India",60.4,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,5.98,40.8,17.1,26.9,2026-06-24 02:30:00+00:00,2026-06-24,24.7,44.4,0.0,10.6,2026-06-24 06:30:00+00:00,Valley Harvest,"Maharashtra, India",53.6,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,5.98,40.8,17.1,26.9,2026-06-24 02:30:00+00:00,2026-06-24,24.7,44.4,0.0,10.6,2026-06-24 06:30:00+00:00,Valley Harvest,"Maharashtra, India",53.6,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,5.98,40.8,17.1,26.9,2026-06-24 02:30:00+00:00,2026-06-24,24.7,44.4,0.0,10.6,2026-06-24 06:30:00+00:00,Valley Harvest,"Maharashtra, India",53.6,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,5.87,38.7,15.7,24.7,2026-06-25 02:30:00+00:00,2026-06-25,27.4,48.6,0.0,8.2,2026-06-25 06:30:00+00:00,Valley Harvest,"Maharashtra, India",35.1,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,5.87,38.7,15.7,24.7,2026-06-25 02:30:00+00:00,2026-06-25,27.4,48.6,0.0,8.2,2026-06-25 06:30:00+00:00,Valley Harvest,"Maharashtra, India",35.1,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,5.87,38.7,15.7,24.7,2026-06-25 02:30:00+00:00,2026-06-25,27.4,48.6,0.0,8.2,2026-06-25 06:30:00+00:00,Valley Harvest,"Maharashtra, India",35.1,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,5.95,35.7,19.0,22.1,2026-06-26 02:30:00+00:00,2026-06-26,27.1,49.5,0.0,22.0,2026-06-26 06:30:00+00:00,Valley Harvest,"Maharashtra, India",30.0,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,5.95,35.7,19.0,22.1,2026-06-26 02:30:00+00:00,2026-06-26,27.1,49.5,0.0,22.0,2026-06-26 06:30:00+00:00,Valley Harvest,"Maharashtra, India",30.0,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,5.95,35.7,19.0,22.1,2026-06-26 02:30:00+00:00,2026-06-26,27.1,49.5,0.0,22.0,2026-06-26 06:30:00+00:00,Valley Harvest,"Maharashtra, India",30.0,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,5.97,44.2,17.3,28.3,2026-06-27 02:30:00+00:00,2026-06-27,27.3,49.4,0.0,18.7,2026-06-27 06:30:00+00:00,Valley Harvest,"Maharashtra, India",64.3,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,5.97,44.2,17.3,28.3,2026-06-27 02:30:00+00:00,2026-06-27,27.3,49.4,0.0,18.7,2026-06-27 06:30:00+00:00,Valley Harvest,"Maharashtra, India",64.3,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,5.97,44.2,17.3,28.3,2026-06-27 02:30:00+00:00,2026-06-27,27.3,49.4,0.0,18.7,2026-06-27 06:30:00+00:00,Valley Harvest,"Maharashtra, India",64.3,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,6.03,41.3,15.7,26.7,2026-06-28 02:30:00+00:00,2026-06-28,28.5,54.4,9.19,18.9,2026-06-28 06:30:00+00:00,Valley Harvest,"Maharashtra, India",52.8,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,6.03,41.3,15.7,26.7,2026-06-28 02:30:00+00:00,2026-06-28,28.5,54.4,9.19,18.9,2026-06-28 06:30:00+00:00,Valley Harvest,"Maharashtra, India",52.8,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,6.03,41.3,15.7,26.7,2026-06-28 02:30:00+00:00,2026-06-28,28.5,54.4,9.19,18.9,2026-06-28 06:30:00+00:00,Valley Harvest,"Maharashtra, India",52.8,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,6.16,40.8,18.3,24.1,2026-06-29 02:30:00+00:00,2026-06-29,27.3,54.8,0.0,15.2,2026-06-29 06:30:00+00:00,Valley Harvest,"Maharashtra, India",47.6,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,6.16,40.8,18.3,24.1,2026-06-29 02:30:00+00:00,2026-06-29,27.3,54.8,0.0,15.2,2026-06-29 06:30:00+00:00,Valley Harvest,"Maharashtra, India",47.6,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,6.16,40.8,18.3,24.1,2026-06-29 02:30:00+00:00,2026-06-29,27.3,54.8,0.0,15.2,2026-06-29 06:30:00+00:00,Valley Harvest,"Maharashtra, India",47.6,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,6.25,37.9,17.1,22.6,2026-06-30 02:30:00+00:00,2026-06-30,28.7,51.6,0.0,14.6,2026-06-30 06:30:00+00:00,Valley Harvest,"Maharashtra, India",35.5,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,6.25,37.9,17.1,22.6,2026-06-30 02:30:00+00:00,2026-06-30,28.7,51.6,0.0,14.6,2026-06-30 06:30:00+00:00,Valley Harvest,"Maharashtra, India",35.5,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,6.25,37.9,17.1,22.6,2026-06-30 02:30:00+00:00,2026-06-30,28.7,51.6,0.0,14.6,2026-06-30 06:30:00+00:00,Valley Harvest,"Maharashtra, India",35.5,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,6.43,36.6,15.9,29.0,2026-07-01 02:30:00+00:00,2026-07-01,30.2,54.2,0.0,10.4,2026-07-01 06:30:00+00:00,Valley Harvest,"Maharashtra, India",51.3,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,6.43,36.6,15.9,29.0,2026-07-01 02:30:00+00:00,2026-07-01,30.2,54.2,0.0,10.4,2026-07-01 06:30:00+00:00,Valley Harvest,"Maharashtra, India",51.3,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,6.43,36.6,15.9,29.0,2026-07-01 02:30:00+00:00,2026-07-01,30.2,54.2,0.0,10.4,2026-07-01 06:30:00+00:00,Valley Harvest,"Maharashtra, India",51.3,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,6.35,43.0,18.1,26.7,2026-07-02 02:30:00+00:00,2026-07-02,29.6,62.1,0.0,8.4,2026-07-02 06:30:00+00:00,Valley Harvest,"Maharashtra, India",59.6,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,6.35,43.0,18.1,26.7,2026-07-02 02:30:00+00:00,2026-07-02,29.6,62.1,0.0,8.4,2026-07-02 06:30:00+00:00,Valley Harvest,"Maharashtra, India",59.6,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,6.35,43.0,18.1,26.7,2026-07-02 02:30:00+00:00,2026-07-02,29.6,62.1,0.0,8.4,2026-07-02 06:30:00+00:00,Valley Harvest,"Maharashtra, India",59.6,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,6.43,41.9,17.0,25.1,2026-07-03 02:30:00+00:00,2026-07-03,29.5,63.4,0.0,21.8,2026-07-03 06:30:00+00:00,Valley Harvest,"Maharashtra, India",50.9,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,6.43,41.9,17.0,25.1,2026-07-03 02:30:00+00:00,2026-07-03,29.5,63.4,0.0,21.8,2026-07-03 06:30:00+00:00,Valley Harvest,"Maharashtra, India",50.9,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,6.43,41.9,17.0,25.1,2026-07-03 02:30:00+00:00,2026-07-03,29.5,63.4,0.0,21.8,2026-07-03 06:30:00+00:00,Valley Harvest,"Maharashtra, India",50.9,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,6.53,40.2,15.7,23.4,2026-07-04 02:30:00+00:00,2026-07-04,29.6,61.7,10.88,19.6,2026-07-04 06:30:00+00:00,Valley Harvest,"Maharashtra, India",40.4,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,6.53,40.2,15.7,23.4,2026-07-04 02:30:00+00:00,2026-07-04,29.6,61.7,10.88,19.6,2026-07-04 06:30:00+00:00,Valley Harvest,"Maharashtra, India",40.4,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,6.53,40.2,15.7,23.4,2026-07-04 02:30:00+00:00,2026-07-04,29.6,61.7,10.88,19.6,2026-07-04 06:30:00+00:00,Valley Harvest,"Maharashtra, India",40.4,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,6.58,37.3,18.4,29.4,2026-07-05 02:30:00+00:00,2026-07-05,29.9,63.2,0.0,17.1,2026-07-05 06:30:00+00:00,Valley Harvest,"Maharashtra, India",57.5,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,6.58,37.3,18.4,29.4,2026-07-05 02:30:00+00:00,2026-07-05,29.9,63.2,0.0,17.1,2026-07-05 06:30:00+00:00,Valley Harvest,"Maharashtra, India",57.5,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,6.58,37.3,18.4,29.4,2026-07-05 02:30:00+00:00,2026-07-05,29.9,63.2,0.0,17.1,2026-07-05 06:30:00+00:00,Valley Harvest,"Maharashtra, India",57.5,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,6.65,36.4,16.9,26.5,2026-07-06 02:30:00+00:00,2026-07-06,30.6,67.7,0.0,14.6,2026-07-06 06:30:00+00:00,Valley Harvest,"Maharashtra, India",44.5,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,6.65,36.4,16.9,26.5,2026-07-06 02:30:00+00:00,2026-07-06,30.6,67.7,0.0,14.6,2026-07-06 06:30:00+00:00,Valley Harvest,"Maharashtra, India",44.5,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,6.65,36.4,16.9,26.5,2026-07-06 02:30:00+00:00,2026-07-06,30.6,67.7,0.0,14.6,2026-07-06 06:30:00+00:00,Valley Harvest,"Maharashtra, India",44.5,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,6.63,43.4,15.3,24.5,2026-07-07 02:30:00+00:00,2026-07-07,30.6,65.5,0.0,12.3,2026-07-07 06:30:00+00:00,Valley Harvest,"Maharashtra, India",49.4,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,6.63,43.4,15.3,24.5,2026-07-07 02:30:00+00:00,2026-07-07,30.6,65.5,0.0,12.3,2026-07-07 06:30:00+00:00,Valley Harvest,"Maharashtra, India",49.4,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,6.63,43.4,15.3,24.5,2026-07-07 02:30:00+00:00,2026-07-07,30.6,65.5,0.0,12.3,2026-07-07 06:30:00+00:00,Valley Harvest,"Maharashtra, India",49.4,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,6.65,41.7,18.3,22.9,2026-07-08 02:30:00+00:00,2026-07-08,29.8,70.0,0.0,12.5,2026-07-08 06:30:00+00:00,Valley Harvest,"Maharashtra, India",45.6,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,6.65,41.7,18.3,22.9,2026-07-08 02:30:00+00:00,2026-07-08,29.8,70.0,0.0,12.5,2026-07-08 06:30:00+00:00,Valley Harvest,"Maharashtra, India",45.6,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,6.65,41.7,18.3,22.9,2026-07-08 02:30:00+00:00,2026-07-08,29.8,70.0,0.0,12.5,2026-07-08 06:30:00+00:00,Valley Harvest,"Maharashtra, India",45.6,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,6.64,40.7,17.3,28.8,2026-07-09 02:30:00+00:00,2026-07-09,29.2,66.5,0.0,10.9,2026-07-09 06:30:00+00:00,Valley Harvest,"Maharashtra, India",60.6,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,6.64,40.7,17.3,28.8,2026-07-09 02:30:00+00:00,2026-07-09,29.2,66.5,0.0,10.9,2026-07-09 06:30:00+00:00,Valley Harvest,"Maharashtra, India",60.6,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,6.64,40.7,17.3,28.8,2026-07-09 02:30:00+00:00,2026-07-09,29.2,66.5,0.0,10.9,2026-07-09 06:30:00+00:00,Valley Harvest,"Maharashtra, India",60.6,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,6.67,37.3,15.9,26.9,2026-07-10 02:30:00+00:00,2026-07-10,28.1,70.7,4.52,20.8,2026-07-10 06:30:00+00:00,Valley Harvest,"Maharashtra, India",46.1,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,6.67,37.3,15.9,26.9,2026-07-10 02:30:00+00:00,2026-07-10,28.1,70.7,4.52,20.8,2026-07-10 06:30:00+00:00,Valley Harvest,"Maharashtra, India",46.1,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,6.67,37.3,15.9,26.9,2026-07-10 02:30:00+00:00,2026-07-10,28.1,70.7,4.52,20.8,2026-07-10 06:30:00+00:00,Valley Harvest,"Maharashtra, India",46.1,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,6.56,35.6,19.0,25.4,2026-07-11 02:30:00+00:00,2026-07-11,28.9,64.6,0.0,19.6,2026-07-11 06:30:00+00:00,Valley Harvest,"Maharashtra, India",42.7,Wheat,HD-2967,PLANTED,6
+cmrmgqypr001wzkltaory84bc,6.56,35.6,19.0,25.4,2026-07-11 02:30:00+00:00,2026-07-11,28.9,64.6,0.0,19.6,2026-07-11 06:30:00+00:00,Valley Harvest,"Maharashtra, India",42.7,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,6.56,35.6,19.0,25.4,2026-07-11 02:30:00+00:00,2026-07-11,28.9,64.6,0.0,19.6,2026-07-11 06:30:00+00:00,Valley Harvest,"Maharashtra, India",42.7,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,6.56,35.6,19.0,25.4,2026-07-11 02:30:00+00:00,2026-07-11,28.9,64.6,0.0,19.6,2026-07-11 06:30:00+00:00,Valley Harvest,"Maharashtra, India",42.7,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,6.55,44.2,17.3,22.1,2026-07-12 02:30:00+00:00,2026-07-12,27.1,65.6,0.0,17.1,2026-07-12 06:30:00+00:00,Valley Harvest,"Maharashtra, India",46.4,Wheat,HD-2967,PLANTED,6
+cmrmgqypr001wzkltaory84bc,6.55,44.2,17.3,22.1,2026-07-12 02:30:00+00:00,2026-07-12,27.1,65.6,0.0,17.1,2026-07-12 06:30:00+00:00,Valley Harvest,"Maharashtra, India",46.4,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,6.55,44.2,17.3,22.1,2026-07-12 02:30:00+00:00,2026-07-12,27.1,65.6,0.0,17.1,2026-07-12 06:30:00+00:00,Valley Harvest,"Maharashtra, India",46.4,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,6.55,44.2,17.3,22.1,2026-07-12 02:30:00+00:00,2026-07-12,27.1,65.6,0.0,17.1,2026-07-12 06:30:00+00:00,Valley Harvest,"Maharashtra, India",46.4,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,6.57,42.7,15.9,28.1,2026-07-13 02:30:00+00:00,2026-07-13,26.7,73.1,0.0,14.6,2026-07-13 06:30:00+00:00,Valley Harvest,"Maharashtra, India",60.2,Wheat,HD-2967,PLANTED,6
+cmrmgqypr001wzkltaory84bc,6.57,42.7,15.9,28.1,2026-07-13 02:30:00+00:00,2026-07-13,26.7,73.1,0.0,14.6,2026-07-13 06:30:00+00:00,Valley Harvest,"Maharashtra, India",60.2,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,6.57,42.7,15.9,28.1,2026-07-13 02:30:00+00:00,2026-07-13,26.7,73.1,0.0,14.6,2026-07-13 06:30:00+00:00,Valley Harvest,"Maharashtra, India",60.2,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,6.57,42.7,15.9,28.1,2026-07-13 02:30:00+00:00,2026-07-13,26.7,73.1,0.0,14.6,2026-07-13 06:30:00+00:00,Valley Harvest,"Maharashtra, India",60.2,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,6.39,40.5,18.7,26.3,2026-07-14 02:30:00+00:00,2026-07-14,26.4,69.8,0.0,12.7,2026-07-14 06:30:00+00:00,Valley Harvest,"Maharashtra, India",54.5,Wheat,HD-2967,PLANTED,6
+cmrmgqypr001wzkltaory84bc,6.39,40.5,18.7,26.3,2026-07-14 02:30:00+00:00,2026-07-14,26.4,69.8,0.0,12.7,2026-07-14 06:30:00+00:00,Valley Harvest,"Maharashtra, India",54.5,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,6.39,40.5,18.7,26.3,2026-07-14 02:30:00+00:00,2026-07-14,26.4,69.8,0.0,12.7,2026-07-14 06:30:00+00:00,Valley Harvest,"Maharashtra, India",54.5,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,6.39,40.5,18.7,26.3,2026-07-14 02:30:00+00:00,2026-07-14,26.4,69.8,0.0,12.7,2026-07-14 06:30:00+00:00,Valley Harvest,"Maharashtra, India",54.5,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,6.32,37.4,16.5,24.8,2026-07-15 02:30:00+00:00,2026-07-15,26.5,69.1,0.0,10.5,2026-07-15 06:30:00+00:00,Valley Harvest,"Maharashtra, India",40.6,Wheat,HD-2967,PLANTED,6
+cmrmgqypr001wzkltaory84bc,6.32,37.4,16.5,24.8,2026-07-15 02:30:00+00:00,2026-07-15,26.5,69.1,0.0,10.5,2026-07-15 06:30:00+00:00,Valley Harvest,"Maharashtra, India",40.6,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,6.32,37.4,16.5,24.8,2026-07-15 02:30:00+00:00,2026-07-15,26.5,69.1,0.0,10.5,2026-07-15 06:30:00+00:00,Valley Harvest,"Maharashtra, India",40.6,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,6.32,37.4,16.5,24.8,2026-07-15 02:30:00+00:00,2026-07-15,26.5,69.1,0.0,10.5,2026-07-15 06:30:00+00:00,Valley Harvest,"Maharashtra, India",40.6,Sugarcane,Co 0238,GROWING,101
+cmrmgqypr001wzkltaory84bc,6.33,37.0,15.5,23.1,2026-07-16 02:30:00+00:00,2026-07-16,25.2,69.4,9.36,9.0,2026-07-16 06:30:00+00:00,Valley Harvest,"Maharashtra, India",33.0,Wheat,HD-2967,PLANTED,6
+cmrmgqypr001wzkltaory84bc,6.33,37.0,15.5,23.1,2026-07-16 02:30:00+00:00,2026-07-16,25.2,69.4,9.36,9.0,2026-07-16 06:30:00+00:00,Valley Harvest,"Maharashtra, India",33.0,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqypr001wzkltaory84bc,6.33,37.0,15.5,23.1,2026-07-16 02:30:00+00:00,2026-07-16,25.2,69.4,9.36,9.0,2026-07-16 06:30:00+00:00,Valley Harvest,"Maharashtra, India",33.0,Rice,Basmati 370,MONITORING,46
+cmrmgqypr001wzkltaory84bc,6.33,37.0,15.5,23.1,2026-07-16 02:30:00+00:00,2026-07-16,25.2,69.4,9.36,9.0,2026-07-16 06:30:00+00:00,Valley Harvest,"Maharashtra, India",33.0,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,6.18,43.8,18.1,24.5,2026-06-17 02:30:00+00:00,2026-06-17,21.7,39.7,0.0,12.5,2026-06-17 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",54.3,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,6.18,43.8,18.1,24.5,2026-06-17 02:30:00+00:00,2026-06-17,21.7,39.7,0.0,12.5,2026-06-17 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",54.3,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,6.18,43.8,18.1,24.5,2026-06-17 02:30:00+00:00,2026-06-17,21.7,39.7,0.0,12.5,2026-06-17 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",54.3,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,6.03,41.7,16.8,23.4,2026-06-18 02:30:00+00:00,2026-06-18,23.8,37.7,0.0,8.1,2026-06-18 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",44.9,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,6.03,41.7,16.8,23.4,2026-06-18 02:30:00+00:00,2026-06-18,23.8,37.7,0.0,8.1,2026-06-18 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",44.9,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,6.03,41.7,16.8,23.4,2026-06-18 02:30:00+00:00,2026-06-18,23.8,37.7,0.0,8.1,2026-06-18 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",44.9,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,5.9,39.4,15.5,28.0,2026-06-19 02:30:00+00:00,2026-06-19,22.2,44.8,0.0,22.0,2026-06-19 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",47.9,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,5.9,39.4,15.5,28.0,2026-06-19 02:30:00+00:00,2026-06-19,22.2,44.8,0.0,22.0,2026-06-19 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",47.9,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,5.9,39.4,15.5,28.0,2026-06-19 02:30:00+00:00,2026-06-19,22.2,44.8,0.0,22.0,2026-06-19 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",47.9,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,6.02,37.2,18.5,27.0,2026-06-20 02:30:00+00:00,2026-06-20,24.7,40.2,0.0,18.6,2026-06-20 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",50.0,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,6.02,37.2,18.5,27.0,2026-06-20 02:30:00+00:00,2026-06-20,24.7,40.2,0.0,18.6,2026-06-20 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",50.0,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,6.02,37.2,18.5,27.0,2026-06-20 02:30:00+00:00,2026-06-20,24.7,40.2,0.0,18.6,2026-06-20 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",50.0,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,5.83,35.6,17.1,24.5,2026-06-21 02:30:00+00:00,2026-06-21,24.7,44.3,0.0,17.2,2026-06-21 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",28.6,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,5.83,35.6,17.1,24.5,2026-06-21 02:30:00+00:00,2026-06-21,24.7,44.3,0.0,17.2,2026-06-21 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",28.6,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,5.83,35.6,17.1,24.5,2026-06-21 02:30:00+00:00,2026-06-21,24.7,44.3,0.0,17.2,2026-06-21 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",28.6,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,5.84,43.9,15.4,23.1,2026-06-22 02:30:00+00:00,2026-06-22,24.3,40.6,9.54,16.0,2026-06-22 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",38.1,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,5.84,43.9,15.4,23.1,2026-06-22 02:30:00+00:00,2026-06-22,24.3,40.6,9.54,16.0,2026-06-22 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",38.1,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,5.84,43.9,15.4,23.1,2026-06-22 02:30:00+00:00,2026-06-22,24.3,40.6,9.54,16.0,2026-06-22 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",38.1,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,5.97,42.8,18.1,29.3,2026-06-23 02:30:00+00:00,2026-06-23,26.2,45.3,0.0,14.7,2026-06-23 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",65.9,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,5.97,42.8,18.1,29.3,2026-06-23 02:30:00+00:00,2026-06-23,26.2,45.3,0.0,14.7,2026-06-23 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",65.9,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,5.97,42.8,18.1,29.3,2026-06-23 02:30:00+00:00,2026-06-23,26.2,45.3,0.0,14.7,2026-06-23 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",65.9,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,5.96,40.8,16.9,26.2,2026-06-24 02:30:00+00:00,2026-06-24,26.5,46.5,0.0,10.4,2026-06-24 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",50.1,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,5.96,40.8,16.9,26.2,2026-06-24 02:30:00+00:00,2026-06-24,26.5,46.5,0.0,10.4,2026-06-24 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",50.1,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,5.96,40.8,16.9,26.2,2026-06-24 02:30:00+00:00,2026-06-24,26.5,46.5,0.0,10.4,2026-06-24 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",50.1,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,6.03,37.5,15.8,25.1,2026-06-25 02:30:00+00:00,2026-06-25,27.6,49.8,0.0,10.9,2026-06-25 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",40.7,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,6.03,37.5,15.8,25.1,2026-06-25 02:30:00+00:00,2026-06-25,27.6,49.8,0.0,10.9,2026-06-25 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",40.7,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,6.03,37.5,15.8,25.1,2026-06-25 02:30:00+00:00,2026-06-25,27.6,49.8,0.0,10.9,2026-06-25 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",40.7,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,6.04,35.0,18.0,22.8,2026-06-26 02:30:00+00:00,2026-06-26,26.6,52.7,0.0,21.8,2026-06-26 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",31.9,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,6.04,35.0,18.0,22.8,2026-06-26 02:30:00+00:00,2026-06-26,26.6,52.7,0.0,21.8,2026-06-26 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",31.9,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,6.04,35.0,18.0,22.8,2026-06-26 02:30:00+00:00,2026-06-26,26.6,52.7,0.0,21.8,2026-06-26 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",31.9,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,6.0,43.8,17.2,28.3,2026-06-27 02:30:00+00:00,2026-06-27,28.3,52.0,0.0,18.8,2026-06-27 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",64.8,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,6.0,43.8,17.2,28.3,2026-06-27 02:30:00+00:00,2026-06-27,28.3,52.0,0.0,18.8,2026-06-27 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",64.8,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,6.0,43.8,17.2,28.3,2026-06-27 02:30:00+00:00,2026-06-27,28.3,52.0,0.0,18.8,2026-06-27 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",64.8,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,6.06,41.4,15.1,26.5,2026-06-28 02:30:00+00:00,2026-06-28,27.4,48.1,4.99,16.6,2026-06-28 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",51.5,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,6.06,41.4,15.1,26.5,2026-06-28 02:30:00+00:00,2026-06-28,27.4,48.1,4.99,16.6,2026-06-28 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",51.5,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,6.06,41.4,15.1,26.5,2026-06-28 02:30:00+00:00,2026-06-28,27.4,48.1,4.99,16.6,2026-06-28 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",51.5,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,6.18,40.8,18.6,25.4,2026-06-29 02:30:00+00:00,2026-06-29,27.3,51.4,0.0,14.4,2026-06-29 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",52.1,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,6.18,40.8,18.6,25.4,2026-06-29 02:30:00+00:00,2026-06-29,27.3,51.4,0.0,14.4,2026-06-29 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",52.1,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,6.18,40.8,18.6,25.4,2026-06-29 02:30:00+00:00,2026-06-29,27.3,51.4,0.0,14.4,2026-06-29 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",52.1,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,6.25,38.4,17.5,22.2,2026-06-30 02:30:00+00:00,2026-06-30,28.0,55.0,0.0,14.3,2026-06-30 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",35.8,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,6.25,38.4,17.5,22.2,2026-06-30 02:30:00+00:00,2026-06-30,28.0,55.0,0.0,14.3,2026-06-30 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",35.8,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,6.25,38.4,17.5,22.2,2026-06-30 02:30:00+00:00,2026-06-30,28.0,55.0,0.0,14.3,2026-06-30 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",35.8,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,6.42,36.5,15.5,28.6,2026-07-01 02:30:00+00:00,2026-07-01,30.1,57.1,0.0,11.1,2026-07-01 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",49.2,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,6.42,36.5,15.5,28.6,2026-07-01 02:30:00+00:00,2026-07-01,30.1,57.1,0.0,11.1,2026-07-01 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",49.2,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,6.42,36.5,15.5,28.6,2026-07-01 02:30:00+00:00,2026-07-01,30.1,57.1,0.0,11.1,2026-07-01 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",49.2,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,6.37,43.1,18.7,26.5,2026-07-02 02:30:00+00:00,2026-07-02,28.9,62.3,0.0,8.0,2026-07-02 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",60.1,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,6.37,43.1,18.7,26.5,2026-07-02 02:30:00+00:00,2026-07-02,28.9,62.3,0.0,8.0,2026-07-02 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",60.1,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,6.37,43.1,18.7,26.5,2026-07-02 02:30:00+00:00,2026-07-02,28.9,62.3,0.0,8.0,2026-07-02 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",60.1,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,6.58,42.2,16.7,24.1,2026-07-03 02:30:00+00:00,2026-07-03,30.5,58.7,0.0,21.4,2026-07-03 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",47.9,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,6.58,42.2,16.7,24.1,2026-07-03 02:30:00+00:00,2026-07-03,30.5,58.7,0.0,21.4,2026-07-03 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",47.9,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,6.58,42.2,16.7,24.1,2026-07-03 02:30:00+00:00,2026-07-03,30.5,58.7,0.0,21.4,2026-07-03 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",47.9,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,6.53,40.1,15.1,23.4,2026-07-04 02:30:00+00:00,2026-07-04,28.5,57.8,5.25,18.2,2026-07-04 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",39.3,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,6.53,40.1,15.1,23.4,2026-07-04 02:30:00+00:00,2026-07-04,28.5,57.8,5.25,18.2,2026-07-04 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",39.3,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,6.53,40.1,15.1,23.4,2026-07-04 02:30:00+00:00,2026-07-04,28.5,57.8,5.25,18.2,2026-07-04 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",39.3,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,6.67,38.8,18.6,28.2,2026-07-05 02:30:00+00:00,2026-07-05,30.2,64.4,0.0,17.7,2026-07-05 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",57.0,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,6.67,38.8,18.6,28.2,2026-07-05 02:30:00+00:00,2026-07-05,30.2,64.4,0.0,17.7,2026-07-05 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",57.0,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,6.67,38.8,18.6,28.2,2026-07-05 02:30:00+00:00,2026-07-05,30.2,64.4,0.0,17.7,2026-07-05 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",57.0,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,6.62,37.0,16.9,26.5,2026-07-06 02:30:00+00:00,2026-07-06,28.6,61.5,0.0,16.3,2026-07-06 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",45.7,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,6.62,37.0,16.9,26.5,2026-07-06 02:30:00+00:00,2026-07-06,28.6,61.5,0.0,16.3,2026-07-06 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",45.7,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,6.62,37.0,16.9,26.5,2026-07-06 02:30:00+00:00,2026-07-06,28.6,61.5,0.0,16.3,2026-07-06 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",45.7,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,6.72,44.8,15.5,25.3,2026-07-07 02:30:00+00:00,2026-07-07,30.7,60.4,0.0,14.0,2026-07-07 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",54.9,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,6.72,44.8,15.5,25.3,2026-07-07 02:30:00+00:00,2026-07-07,30.7,60.4,0.0,14.0,2026-07-07 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",54.9,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,6.72,44.8,15.5,25.3,2026-07-07 02:30:00+00:00,2026-07-07,30.7,60.4,0.0,14.0,2026-07-07 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",54.9,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,6.73,42.9,18.4,23.0,2026-07-08 02:30:00+00:00,2026-07-08,28.9,68.5,0.0,11.9,2026-07-08 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",48.3,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,6.73,42.9,18.4,23.0,2026-07-08 02:30:00+00:00,2026-07-08,28.9,68.5,0.0,11.9,2026-07-08 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",48.3,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,6.73,42.9,18.4,23.0,2026-07-08 02:30:00+00:00,2026-07-08,28.9,68.5,0.0,11.9,2026-07-08 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",48.3,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,6.72,39.1,16.8,28.8,2026-07-09 02:30:00+00:00,2026-07-09,30.3,69.2,0.0,9.8,2026-07-09 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",56.8,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,6.72,39.1,16.8,28.8,2026-07-09 02:30:00+00:00,2026-07-09,30.3,69.2,0.0,9.8,2026-07-09 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",56.8,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,6.72,39.1,16.8,28.8,2026-07-09 02:30:00+00:00,2026-07-09,30.3,69.2,0.0,9.8,2026-07-09 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",56.8,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,6.59,37.8,15.3,26.4,2026-07-10 02:30:00+00:00,2026-07-10,29.4,64.3,4.48,22.1,2026-07-10 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",44.6,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,6.59,37.8,15.3,26.4,2026-07-10 02:30:00+00:00,2026-07-10,29.4,64.3,4.48,22.1,2026-07-10 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",44.6,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,6.59,37.8,15.3,26.4,2026-07-10 02:30:00+00:00,2026-07-10,29.4,64.3,4.48,22.1,2026-07-10 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",44.6,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,6.55,35.8,18.2,25.5,2026-07-11 02:30:00+00:00,2026-07-11,29.1,72.8,0.0,20.1,2026-07-11 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",42.2,Wheat,HD-2967,PLANTED,6
+cmrmgqytm003qzklt3kl4eijp,6.55,35.8,18.2,25.5,2026-07-11 02:30:00+00:00,2026-07-11,29.1,72.8,0.0,20.1,2026-07-11 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",42.2,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,6.55,35.8,18.2,25.5,2026-07-11 02:30:00+00:00,2026-07-11,29.1,72.8,0.0,20.1,2026-07-11 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",42.2,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,6.55,35.8,18.2,25.5,2026-07-11 02:30:00+00:00,2026-07-11,29.1,72.8,0.0,20.1,2026-07-11 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",42.2,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,6.6,44.5,16.7,22.0,2026-07-12 02:30:00+00:00,2026-07-12,28.3,68.3,0.0,16.6,2026-07-12 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",45.8,Wheat,HD-2967,PLANTED,6
+cmrmgqytm003qzklt3kl4eijp,6.6,44.5,16.7,22.0,2026-07-12 02:30:00+00:00,2026-07-12,28.3,68.3,0.0,16.6,2026-07-12 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",45.8,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,6.6,44.5,16.7,22.0,2026-07-12 02:30:00+00:00,2026-07-12,28.3,68.3,0.0,16.6,2026-07-12 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",45.8,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,6.6,44.5,16.7,22.0,2026-07-12 02:30:00+00:00,2026-07-12,28.3,68.3,0.0,16.6,2026-07-12 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",45.8,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,6.49,42.0,15.0,29.0,2026-07-13 02:30:00+00:00,2026-07-13,27.4,70.3,0.0,14.3,2026-07-13 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",60.3,Wheat,HD-2967,PLANTED,6
+cmrmgqytm003qzklt3kl4eijp,6.49,42.0,15.0,29.0,2026-07-13 02:30:00+00:00,2026-07-13,27.4,70.3,0.0,14.3,2026-07-13 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",60.3,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,6.49,42.0,15.0,29.0,2026-07-13 02:30:00+00:00,2026-07-13,27.4,70.3,0.0,14.3,2026-07-13 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",60.3,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,6.49,42.0,15.0,29.0,2026-07-13 02:30:00+00:00,2026-07-13,27.4,70.3,0.0,14.3,2026-07-13 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",60.3,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,6.39,39.4,18.7,27.4,2026-07-14 02:30:00+00:00,2026-07-14,26.4,67.2,0.0,14.1,2026-07-14 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",55.8,Wheat,HD-2967,PLANTED,6
+cmrmgqytm003qzklt3kl4eijp,6.39,39.4,18.7,27.4,2026-07-14 02:30:00+00:00,2026-07-14,26.4,67.2,0.0,14.1,2026-07-14 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",55.8,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,6.39,39.4,18.7,27.4,2026-07-14 02:30:00+00:00,2026-07-14,26.4,67.2,0.0,14.1,2026-07-14 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",55.8,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,6.39,39.4,18.7,27.4,2026-07-14 02:30:00+00:00,2026-07-14,26.4,67.2,0.0,14.1,2026-07-14 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",55.8,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,6.3,38.3,16.8,24.6,2026-07-15 02:30:00+00:00,2026-07-15,25.4,73.8,0.0,11.3,2026-07-15 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",42.1,Wheat,HD-2967,PLANTED,6
+cmrmgqytm003qzklt3kl4eijp,6.3,38.3,16.8,24.6,2026-07-15 02:30:00+00:00,2026-07-15,25.4,73.8,0.0,11.3,2026-07-15 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",42.1,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,6.3,38.3,16.8,24.6,2026-07-15 02:30:00+00:00,2026-07-15,25.4,73.8,0.0,11.3,2026-07-15 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",42.1,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,6.3,38.3,16.8,24.6,2026-07-15 02:30:00+00:00,2026-07-15,25.4,73.8,0.0,11.3,2026-07-15 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",42.1,Sugarcane,Co 0238,GROWING,101
+cmrmgqytm003qzklt3kl4eijp,6.27,35.7,15.9,23.3,2026-07-16 02:30:00+00:00,2026-07-16,24.6,70.9,6.4,9.2,2026-07-16 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",31.7,Wheat,HD-2967,PLANTED,6
+cmrmgqytm003qzklt3kl4eijp,6.27,35.7,15.9,23.3,2026-07-16 02:30:00+00:00,2026-07-16,24.6,70.9,6.4,9.2,2026-07-16 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",31.7,Cotton,BT-Cotton 451,GROWING,31
+cmrmgqytm003qzklt3kl4eijp,6.27,35.7,15.9,23.3,2026-07-16 02:30:00+00:00,2026-07-16,24.6,70.9,6.4,9.2,2026-07-16 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",31.7,Rice,Basmati 370,MONITORING,46
+cmrmgqytm003qzklt3kl4eijp,6.27,35.7,15.9,23.3,2026-07-16 02:30:00+00:00,2026-07-16,24.6,70.9,6.4,9.2,2026-07-16 06:30:00+00:00,Sunny Acreage,"Fresno, CA, USA",31.7,Sugarcane,Co 0238,GROWING,101
+cmrn4sw8q0001tklt30ekjbh5,6.8,45.0,32.0,28.0,2026-07-16 06:32:04.843000+00:00,2026-07-16,28.0,65.0,12.0,18.0,2026-07-16 06:32:09.577000+00:00,Sunrise Fields,"Punjab, India",88.0,Wheat,HD-2967,PLANTED,0
+cmrn4sw8q0001tklt30ekjbh5,6.5,40.0,20.0,25.0,2026-07-16 06:32:06.076000+00:00,2026-07-16,28.0,65.0,12.0,18.0,2026-07-16 06:32:09.577000+00:00,Sunrise Fields,"Punjab, India",51.3,Wheat,HD-2967,PLANTED,0
+cmrn4sw8q0001tklt30ekjbh5,7.2,35.0,18.0,22.0,2026-07-16 06:32:07.043000+00:00,2026-07-16,28.0,65.0,12.0,18.0,2026-07-16 06:32:09.577000+00:00,Sunrise Fields,"Punjab, India",29.4,Wheat,HD-2967,PLANTED,0
+cmrn4sw8q0001tklt30ekjbh5,6.0,48.0,15.0,30.0,2026-07-16 06:32:08.083000+00:00,2026-07-16,28.0,65.0,12.0,18.0,2026-07-16 06:32:09.577000+00:00,Sunrise Fields,"Punjab, India",75.0,Wheat,HD-2967,PLANTED,0

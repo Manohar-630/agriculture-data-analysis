@@ -1,0 +1,12 @@
+id,name,location,ownerId,createdAt,deletedAt
+cmrmgqyji0002zkltrv25y30v,Sunrise Fields,"Punjab, India",cmrmgqyi20000zkltm07caxox,2026-07-15 19:18:40.734000+00:00,
+cmrmgqypr001wzkltaory84bc,Valley Harvest,"Maharashtra, India",cmrmgqyi20000zkltm07caxox,2026-07-15 19:18:40.959000+00:00,
+cmrmgqytm003qzklt3kl4eijp,Sunny Acreage,"Fresno, CA, USA",cmrmgqyi20000zkltm07caxox,2026-07-15 19:18:41.098000+00:00,
+cmrn4ct2u000rokltuuc0ek9m,Green Acres,"Kyoto, Japan",cmrn4ahe8000qokltgjdkzbyj,2026-07-16 06:19:31.255000+00:00,
+cmrn4sw8q0001tklt30ekjbh5,Sunrise Fields,"Punjab, India",cmrn4su510000tklt9i2yzvce,2026-07-16 06:32:01.850000+00:00,
+cmrn4t4br0009tkltn99b67l1,Valley Harvest,"Maharashtra, India",cmrn4su510000tklt9i2yzvce,2026-07-16 06:32:12.327000+00:00,
+cmrn4t7wg000atklt29x6ukjz,O'Brien & Sons Farm,"California, USA",cmrn4su510000tklt9i2yzvce,2026-07-16 06:32:16.960000+00:00,
+cmrn4tdtm000ftkltz5cnf7b6,This is a super extremely long farm name exceeding fifty characters to verify UI doesn't break,"Punjab, India",cmrn4su510000tklt9i2yzvce,2026-07-16 06:32:24.634000+00:00,
+cmrn52fw300002kltz797z3nc,Sunrise Fields,"California, USA",cmrn4ahe8000qokltgjdkzbyj,2026-07-16 06:39:27.219000+00:00,
+cmrn53ol100012kltk0xhtjax,Valley Harvest,"Oregon, USA",cmrn4ahe8000qokltgjdkzbyj,2026-07-16 06:40:25.142000+00:00,
+cmrn54avf00022kltqolq6i6u,Sunny Acreage,"Texas, USA",cmrn4ahe8000qokltgjdkzbyj,2026-07-16 06:40:54.028000+00:00,
